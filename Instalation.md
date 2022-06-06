@@ -1,5 +1,3 @@
-# Instalation 
-
 ## Pre-reqisit :  
 you should have python v3.8+
 
@@ -8,6 +6,7 @@ on a Debian 11 system :
 apt install python3 python3-pip python3-venv
 ```
 
+## Oxomium instalation:
 Not tested yet but it should be working like that : 
 
 ```Shell
@@ -25,6 +24,8 @@ If you want to load the default data (ISO27001 and NIST Policy):
 python manage.py loaddata conformity/fixture/Template-Policy-ISO-27k1.yaml
 python manage.py loaddata conformity/fixture/Template-Policy-NIST.yaml
 ```
+
+## run the application:
 
 For non-production usage
 ```Shell

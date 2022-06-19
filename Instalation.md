@@ -40,6 +40,6 @@ Change the following parameter of `oxomium/settings.py`:
 
 ```
 pip install gunicorn
-
+python manage.py collectstatic
 ```
 deploy systemd unit file, enable and start the service. 

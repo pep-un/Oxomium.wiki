@@ -12,8 +12,8 @@ Not tested yet but it should be working like that :
 ```Shell
 git clone https://github.com/pep-un/Oxomium.git
 cd Oxomium
-python3 -m venv .
-source bin/activate
+python3 -m venv .venv
+source .venv/bin/activate
 pip install -r requirements.txt
 python manage.py migrate
 python manage.py createsuperuser
@@ -37,3 +37,9 @@ Change the following parameter of `oxomium/settings.py`:
 - `SECURITY_KEY` with a uniq key, a script avayable under scripts folder
 - `DEBUG` from `False` to `True`
 - `ALLOWED_HOSTS` according to your configuration
+
+```
+pip install gunicorn
+
+```
+deploy systemd unit file, enable and start the service. 

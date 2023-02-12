@@ -1,5 +1,3 @@
-# OWASP Top Ten
-
 This page is the copy of the OWASP TOP10 recomandation. It has to be completed to check if Oxomium apply correctly the recomandation. 
 
 ## A01:2021-Broken Access Control

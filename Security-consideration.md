@@ -77,7 +77,7 @@ For client side injection:
 
 - Audit log of all users action is in place (Oxomium v3.0)
 - :warning: **TODO** Login of success or failed login
-- :question: **TODO** Export of the user actions login ? 
+- :grey_question: : Export of the user actions login ? 
 
 ## A10:2021-Server-Side Request Forgery 
 

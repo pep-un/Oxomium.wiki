@@ -1,6 +1,7 @@
-This page is based on the OWASP TOP10 recommendation. The purpose is to have a critical regard on the development quality. 
+This page is based on the OWASP TOP10 recommendation. 
+The purpose is to have a critical regard on the development quality. 
 
-TL;DR: No major flow fur several opportunity for improvement. 
+_**TL;DR**: No major flow but several opportunity for improvement._
 
 ## A01:2021-Broken Access Control
 

@@ -46,7 +46,7 @@ python manage.py collectstatic
 ```
 deploy systemd unit file, enable and start the service.
 
-## Check the installation
+## Check the installation
 
 You should check this Django checklist to be sure to have a safe installation : https://docs.djangoproject.com/en/4.1/howto/deployment/checklist/  
 

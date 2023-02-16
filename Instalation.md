@@ -38,8 +38,16 @@ Change the following parameter of `oxomium/settings.py`:
 - `DEBUG` from `False` to `True`
 - `ALLOWED_HOSTS` according to your configuration
 
+Check the configuration with `python manage.py check --deploy` and fix all warning.
+
 ```
 pip install gunicorn
 python manage.py collectstatic
 ```
-deploy systemd unit file, enable and start the service. 
+deploy systemd unit file, enable and start the service.
+
+## Check the installation
+
+You should check this Django checklist to be sure to have a safe installation : https://docs.djangoproject.com/en/4.1/howto/deployment/checklist/  
+
+If your instance is publicly accessible (should it be ?) you can use this online scanner : https://djcheckup.com/ 

@@ -32,6 +32,7 @@ For database injection:
 For client side injection: 
 - data are display by Django template with [XSS protection](https://docs.djangoproject.com/en/4.1/topics/security/#cross-site-scripting-xss-protection).
 - Forms are validated by Django type and Validator.
+- CSP header present in the Nginx configuration template
 - :warning: **TODO**: Add additional validation on form. 
 
 ## A04:2021-Insecure Design 
@@ -46,8 +47,8 @@ For client side injection:
 
 [OWASP](https://owasp.org/Top10/A04_2021-Insecure_Design/)
 
-- :warning: **TODO**: Oxomium config should be safe by default (versus some manual actions today).
-- :warning: **TODO**: Provide Nginx/Apache config model to correctly implement web server security (HTTPS, CORS, listing, *.py not accessible, ...).
+- Configuration template provided to have a secure config of component. 
+- :warning: **TODO**: Imporve config (CORS, *.py not accessible, ...).
 
 ## A06:2021-Vulnerable and Outdated Components 
 

@@ -11,6 +11,7 @@ Not tested yet but it should be working like that :
 
 ```Shell
 git clone https://github.com/pep-un/Oxomium.git
+chown -R www-data:www-data
 cd Oxomium
 python3 -m venv .venv
 source .venv/bin/activate

@@ -34,7 +34,7 @@ python manage.py runserver
 ```
 
 For production usage
-Create a .env file at the root of the git repository and configure the following value : 
+Create a `.env` file at the root of the git repository and configure the following value : 
 - `SECURITY_KEY` with a uniq key, a script avayable under misc folder
 - `DEBUG` to `True`
 - `ALLOWED_HOSTS` according to your configuration

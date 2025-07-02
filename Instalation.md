@@ -34,10 +34,11 @@ python manage.py runserver
 ```
 
 For production usage
-Change the following parameter of `oxomium/settings.py`:
-- `SECURITY_KEY` with a uniq key, a script avayable under scripts folder
-- `DEBUG` from `False` to `True`
+Create a .env file at the root of the git repository and configure the following value : 
+- `SECURITY_KEY` with a uniq key, a script avayable under misc folder
+- `DEBUG` to `True`
 - `ALLOWED_HOSTS` according to your configuration
+- `SECURE_HSTS_INCLUDE_SUBDOMAINS` and `SECURE_HSTS_PRELOAD` to `True`
 
 Check the configuration with `python manage.py check --deploy` and fix all warning.
 

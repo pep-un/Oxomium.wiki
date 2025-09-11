@@ -13,7 +13,6 @@ Resources:
 - All access control are based on Django Framwork, all View and Form must inherited from [LoginRequiredMixin](https://docs.djangoproject.com/en/4.1/topics/auth/default/) to ensure effective control. 
 - For now, we don't have any role-based access control or any scope limit. This may be introduce in the future with a segmentation by Organization.
 - a unit test verify if all view are using LoginRequiredMixin
-- :warning: the list of function is manual, we need to populate it automatically !
 
 ## A02:2021-Cryptographic Failures 
 
@@ -54,10 +53,8 @@ For client side injection:
 
 [OWASP](https://owasp.org/Top10/A06_2021-Vulnerable_and_Outdated_Components/)
 
-- All components used for Oxomium are maintained.
-- :warning: **TODO**: list 3rd party components correctly
-- :warning: **TODO**: ensure 3rd party components tracking (GitHub Dependency Bot ?)
-
+- All components used for Oxomium are maintained and track with GitHub Dependency Bot
+- :warning: **TODO**: Generate SBOM
 
 ## A07:2021-Identification and Authentication Failures 
 

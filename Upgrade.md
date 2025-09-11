@@ -1,5 +1,3 @@
-# Oxomium upgrade 
-
 A recommended sequence of steps to deploy updates safely in production.
 
 ## Best Practices

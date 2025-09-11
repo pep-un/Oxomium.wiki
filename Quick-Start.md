@@ -1,5 +1,3 @@
-# Quick Start
-
 After installation, the best way to start using Oxomium is:
 
 ## Step 1: Create your first organization

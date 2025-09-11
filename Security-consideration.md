@@ -3,10 +3,12 @@ The purpose is to have a critical regard on the development quality.
 
 _**TL;DR**: No major flow but several opportunity for improvement._
 
-Resources:
-- [Django Security](https://docs.djangoproject.com/en/4.1/topics/security/)
+## Security resources
 
-## OWAS TOP10 analyse
+- [Django Security](https://docs.djangoproject.com/en/5.2/topics/security/)
+
+
+## OWASP TOP10 analyse
 
 ### A01:2021-Broken Access Control
 
